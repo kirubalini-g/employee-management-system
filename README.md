@@ -9,11 +9,11 @@ A web application built with Python and Django to manage employee records. Users
 
 | Login | Employee List |
 |-------|---------------|
-| ![Login](screenshots/login.png) | ![List](screenshots/list.png) |
+| ![Login](screenshots/create.png) | ![List](screenshots/Read.png) |
 
 | Add Employee | Edit Employee |
 |--------------|---------------|
-| ![Add](screenshots/add.png) | ![Edit](screenshots/edit.png) |
+| ![Add](screenshots/Update.png) | ![Edit](screenshots/View.png) |
 
 ## Features
 - Secure login authentication
