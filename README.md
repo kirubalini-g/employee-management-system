@@ -7,13 +7,13 @@ A web application built with Python and Django to manage employee records. Users
 
 ## Screenshots
 
-| Login | Employee List |
-|-------|---------------|
-| ![Login](screenshots/create.png) | ![List](screenshots/Read.png) |
+| Create Employee | Read (Employee List) |
+|-----------------|----------------------|
+| ![Create](screenshots/create.png) | ![Read](screenshots/read.png) |
 
-| Add Employee | Edit Employee |
-|--------------|---------------|
-| ![Add](screenshots/Update.png) | ![Edit](screenshots/View.png) |
+| Update Employee | View / Search |
+|-----------------|---------------|
+| ![Update](screenshots/update.png) | ![View](screenshots/view.png) |
 
 ## Features
 - Secure login authentication
